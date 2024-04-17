@@ -1,3 +1,5 @@
+![](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/blob/main/BB-SC.png)
+
 # Application Layer
 ## FC Body Comfort
 ## FC User App
