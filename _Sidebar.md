@@ -1,5 +1,4 @@
-# Proposed Building Blocks Wiki
-## [Home](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki)
+# [Proposed Building Blocks Wiki](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki)
 ## BB-CSC
 ## BB-SC
 
