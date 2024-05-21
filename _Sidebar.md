@@ -1,6 +1,5 @@
 # [Proposed Building Blocks Wiki](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki)
-- [BB Tags]()
-  - test
+- [BB Tags](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/BB-Tags)
 ***
 - [BB-CSC](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Building-Block-Cloud-Stack-Components-(BB%E2%80%90CSC))
 ***
