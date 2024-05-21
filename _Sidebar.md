@@ -7,14 +7,13 @@
 >> ## BB-E&ST
 >> ## BB-SC-TC
 >> ## MWLayer
->>> ### FC
->>>> #### Communication
->>>> #### LogTrace
->>>> #### Percistency
->>>> #### PlatformHealthManagement
->>>>> ##### [Watchdog](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/BB-Watchdog)
->>>> #### Runtime
->>>> #### Security
+>>> ### FC Communication
+>>> ### FC LogTrace
+>>> ### FC Percistency
+>>> ### FC PlatformHealthManagement
+>>>> #### [Watchdog](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/BB-Watchdog)
+>>> ### FC Runtime
+>>> ### FC Security
 >> ## OSLayer
 
 
