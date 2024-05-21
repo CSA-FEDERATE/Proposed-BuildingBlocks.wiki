@@ -12,7 +12,7 @@
 >>>> #### LogTrace
 >>>> #### Percistency
 >>>> #### PlatformHealthManagement
->>>>> ##### [Watchdog]()
+>>>>> ##### [Watchdog](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/BB-Watchdog)
 >>>> #### Runtime
 >>>> #### Security
 >> ## OSLayer
