@@ -12,7 +12,7 @@
   - [BB-SC-TC (work in progress)](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Building-Blocks-Tool-chains)
   - MWLayer
     - FC Communication
-    - FC LogTrace
+    - FC LogTrace [Readme](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/blob/main/README.md)
     - FC Percistency
     - FC PlatformHealthManagement
       - [Watchdog (work in progress)](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/BB-Watchdog)
