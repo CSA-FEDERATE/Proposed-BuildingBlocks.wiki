@@ -1,4 +1,4 @@
-* BB-SC	 	Building Block Stack Component (In-Vehicle / On-Board)
+* BB-SC &ensp Building Block Stack Component (In-Vehicle / On-Board)
 * BB-CSC	Building Block Cloud Stack Component (Cloud / Off-Board)
 * BB-MU		Building Block Mockup Unit (In-Vehicle / On-Board Component)
 * BB-CMU	Building Block Coud Mockup Unit (Cloud / Off-Board Component)
