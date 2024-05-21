@@ -7,6 +7,13 @@
 >> ## BB-E&ST
 >> ## BB-SC-TC
 >> ## MWLayer
+>>> ### FC
+>>>> #### Communication
+>>>> #### LogTrace
+>>>> #### Percistency
+>>>> #### PlatformHealthManagement
+>>>> #### Runtime
+>>>> #### Security
 >> ## OSLayer
 
 
