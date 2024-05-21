@@ -8,4 +8,7 @@
 |BB-CE&ST|Building Block Cloud Engineering&Support Tools (for Cloud / Off-Board Components)|
 |S-BB|Supporting Building Blocks (Standards, API & Interface Definitions, standarzied Data Model)|
 |FC|Functinal Cluster – Logical group of technically similar BBs|
+|BB-SC-TC|Building Block Stack Component ToolChain (contains compatible set of Engineering & Support Tools and Mockup Units for In-Vehicle dev)|
+|BB-CSC-TC|Building Block Cloud Stack Component ToolChain ToolChain (contains compatible set of Engineering & Support Tools and Mockup Units for Cloud dev)|
+|BB-WE|Whatever Tag / Whitecard|
 
