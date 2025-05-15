@@ -1,4 +1,4 @@
-* **Building Block(s)** were defined as executable code or usable library within the car itself or within the cloud or within the development environment. 
+**Building Block(s)** were defined as executable code or usable library within the car itself or within the cloud or within the development environment. 
 This could include proprietary implementations as well as open-source software or interfaces and application programming interfaces (APIs), which need to be implemented by specific components.
 
 **Building Blocks** are also used to develop, verify or validate, to operate, support and maintain Software Components, Tools or Processes during the whole “Product Life Cycle” and afterwards. 
