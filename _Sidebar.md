@@ -1,4 +1,5 @@
 **Wiki**
+
 * [Introduction](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki#welcome-to-the-proposed-buildingblocks-wiki)
 * [What is the task of the project]
 * [Why is the project worthwhile and useful]
@@ -6,7 +7,17 @@
 
 ** [Getting Started with:] **
 
-* [The Structure]
+* [The structure]
+* [The BB template]
+* [Our git workflow]
+
+** Glossary **
+
+* [Building Blocks]
+* [Building Block Tags]
+* [SDV-Area's]
+* [Examples]
+
 
 
 
