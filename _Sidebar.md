@@ -13,7 +13,7 @@
 
 **[Glossary](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Glossary)**
 
-* [Building Blocks](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Building-Blocks)
+* [Building Block(s)](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Building-Block(s))
 * [Building Block Tags](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Building-Block-Tags)
 * [Area's](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Areas)
 * [Examples]
