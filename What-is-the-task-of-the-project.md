@@ -1,5 +1,3 @@
-# What is the task of the project?
-
 One of the goals of the FEDERATE project is to provide a shared, structured understanding of what is needed to build an open and collaborative SDV ecosystem. This involves three core tasks:
 * Defining a common language through a curated glossary for Building Blocks (BBs) and SDV-related terms, ensuring clarity and alignment across contributors, domains and areas.
 * Collecting and mapping Building Block descriptions within a predefined architectural landscape, making it easier to identify, compare, and connect solutions across the ecosystem.
