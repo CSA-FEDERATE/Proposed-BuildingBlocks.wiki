@@ -14,7 +14,7 @@
 
 **[Glossary](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Glossary)**
 
-* [Building Blocks]
+* [Building Blocks](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Building-Blocks)
 * [Building Block Tags]
 * [SDV-Area's]
 * [Examples]
