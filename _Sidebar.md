@@ -4,6 +4,11 @@
 * [Why is the project worthwhile and useful]
 * [How to use and contribute to the project]
 
+** [Getting Started with:] **
+
+* [The Structure]
+
+
 
 
 
