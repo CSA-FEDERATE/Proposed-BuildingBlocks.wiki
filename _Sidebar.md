@@ -5,7 +5,7 @@
 * [Why is the project worthwhile and useful]
 * [How to use and contribute to the project]
 
-** [Getting Started with:] **
+** Getting Started with: **
 
 * [The structure]
 * [The BB template]
