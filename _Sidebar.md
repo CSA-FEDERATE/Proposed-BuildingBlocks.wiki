@@ -12,7 +12,7 @@
 * [The BB template]
 * [Our git workflow]
 
-** [Glossary](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Glossary) **
+**[Glossary](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Glossary)**
 
 * [Building Blocks]
 * [Building Block Tags]
