@@ -1,5 +1,3 @@
-# Why is the project worthwhile and useful?
-
 FEDERATE offers a unique and practical advantage for anyone navigating the complex landscape of Software-Defined Vehicles (SDVs). It provides a quick, structured overview of existing Building Blocks (BBs), the gaps that still need to be filled and the ongoing global initiatives that are working towards open, modular solutions.
 
 **Note:** Sure this is under construction and will be continuously expanded and supplemented!
