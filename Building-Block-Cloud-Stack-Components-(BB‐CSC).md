@@ -1,3 +1,0 @@
-to do ...
-
-![](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/blob/main/figures/BB-CSC.png)
