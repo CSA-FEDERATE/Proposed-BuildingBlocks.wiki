@@ -7,7 +7,7 @@
 **How to use and contribute to the project**
 
 *Getting Started with:*
-* [The structure]
+* [The repository folder structure]
 * [The BB template]
 * [Our git workflow]
 
