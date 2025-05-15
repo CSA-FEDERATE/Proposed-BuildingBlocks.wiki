@@ -1,0 +1,1 @@
+To make it easier to manage, to find and navigate Building Block (BB) descriptions, we have directly reflected the definitions of BB-Tags, Areas in our GitHub repository’s folder structure.
