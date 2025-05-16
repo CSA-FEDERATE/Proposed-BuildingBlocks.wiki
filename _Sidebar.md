@@ -9,7 +9,7 @@
 *Getting Started with:*
 * [The repository folder structure](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/The-Repository-Folder-Structure)
 * [The BB template]
-* [Our git workflow]
+* [Our git workflow](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Our-git-workflow)
 
 **[Glossary](https://github.com/CSA-FEDERATE/Proposed-BuildingBlocks/wiki/Glossary)**
 
