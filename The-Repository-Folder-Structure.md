@@ -1,10 +1,10 @@
 To make it easier to manage, to find and navigate Building Block (BB) descriptions, we have directly reflected the definitions of BB-Tags, Areas in our GitHub repository’s folder structure.
 
-##addPic
+##addPic 
 
 To further improve orientation, we introduced additional groupings and classifications based on commonly used layered architecture models and domain-specific structures known from the automotive software world. This helps accommodate cases where multiple implementations already exist or are expected for a single Building Block description.
 
-##addPic
+##addPic 
 
 Since part of our mission is to identify gaps in the SDV ecosystem, the repository also contains BB descriptions that currently do not reference any known open implementation. 
 To distinguish between BBs with and without implementation we have mirrored the folder structure once again in a folder called WorkInProgress:
