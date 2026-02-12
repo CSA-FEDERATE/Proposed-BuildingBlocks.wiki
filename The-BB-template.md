@@ -129,4 +129,4 @@ eg.
 
  ## Compliant to
 This field provides the opportunity to describe compliance with frameworks, toolchains, or ecosystems.
-E.g this BB is BAZEL compliant (https://github.com/bazelbuild/bazel) or this BB is compliant with C++20
+E.g this BB is BAZEL compliant (https://github.com/bazelbuild/bazel) or this BB is compliant with C++23 (https://www.iso.org/standard/83626.html)
