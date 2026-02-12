@@ -127,5 +127,6 @@ eg.
 - web service
 
 
- ## Bazel compliance status
- The S-CORE project requires all BB contributions to be ready for BAZEL compliant (https://github.com/bazelbuild/bazel)
+ ## Compliant to
+This field provides the opportunity to describe compliance with frameworks, toolchains, or ecosystems.
+E.g this BB is BAZEL compliant (https://github.com/bazelbuild/bazel) or this BB is compliant with C++20
